@@ -1,0 +1,49 @@
+div{
+    height: 400px;
+    width: 500px;
+    border: solid 2px;
+    margin: auto;
+    text-align: center;
+    margin-top: 18rem;
+    border-radius: 140px 30px 140px 30px;
+    box-shadow: 10px 10px 8px rgba(255, 0, 0, 0.363) ;
+    color: rgb(255, 248, 220);
+    backdrop-filter: blur(4px);
+}
+div:hover{
+    width: 400px;
+    transition: ease-in-out 1s;
+}
+#un{
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    padding-top: 7px;
+    padding-bottom: px;
+    padding-left: 4px;
+    padding-right: 70px;
+    border-radius: 10px;
+}
+
+#u{
+    padding-right: 9rem;
+}
+
+#e{
+    padding-right: 11rem;
+}
+
+#p{
+   padding-right: 9.5rem;
+}
+
+#fp{
+    padding-left: 8rem;
+}
+body{
+    background-image: url(HD-wallpaper-snapchat-red-logo-red-brickwall-snapchat-logo-brands-snapchat-neon-logo-snapchat.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: auto;
+    height: 100vh;
+}
+
